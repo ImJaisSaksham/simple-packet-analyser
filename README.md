@@ -14,7 +14,7 @@ A lightweight web application that visualizes network traffic by analyzing `.csv
 - 📊 **Visualize top 5 IP sources and protocols**
 - ⚡ **Live bar charts using Chart.js**
 - 🎨 Cyber-themed dark UI with neon highlights
-- ☁️ Hosted securely on [Replit](https://replit.com)
+
 
 ---
 
@@ -73,3 +73,5 @@ No.,Time,Source,Destination,Protocol,Length,Info
 2,0.001234,192.168.0.3,192.168.0.1,UDP,70,Info...
 3,0.002345,192.168.0.2,192.168.0.1,ICMP,80,Info...
 ```
+
+In Future more advanced features will be added and improve the overall project quality!
